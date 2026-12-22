@@ -1,12 +1,12 @@
 # Revisión cruzada
 
-[![Revisión cruzada](guia/assets/banner-es.jpg)](https://inematds.github.io/revisao-cruzada/guia/es/)
+[![Revisión cruzada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guía de uso
 
-Consulta la guía completa (página de presentación y paso a paso) en **https://inematds.github.io/revisao-cruzada/guia/es/** · Construye el kit desde cero con [`PLAYBOOK.md`](PLAYBOOK.md) (en portugués)
+Consulta la guía completa (página de presentación y paso a paso) en **https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/es/** · Construye el kit desde cero con [`PLAYBOOK.md`](PLAYBOOK.md) (en portugués)
 
 ## Qué es
 
@@ -17,7 +17,7 @@ Pasas horas trabajando con la IA en un proyecto, te dice «listo, todas las prue
 Abre Claude Code, Codex o Antigravity en tu proyecto y pega lo siguiente.
 
 ```text
-Lee el repositorio https://github.com/inematds/revisao-cruzada (el README, resultados/RESUMO.md y la skill en .claude/skills/revisao-cruzada). Revisa en cuáles de estas herramientas tengo una sesión iniciada con mi suscripción: Claude Code (claude), Codex (codex) y Antigravity (agy). No instales nada ni uses una clave de API. Revisa mi proyecto y dime, en lenguaje sencillo, cuál de los 4 niveles de revisión cruzada (preguntar "perguntar", ida y vuelta "ida e volta", delegar "repassar", bucle "laço") sirve para el trabajo que acabo de hacer, quién asumiría cada rol y cuánto debería tardar. Si solo tengo un modelo, muéstrame cómo hacerlo con sesiones nuevas de ese modelo. No cambies, instales ni ejecutes nada antes de que te dé el sí. Cuando te dé el sí, ejecuta un solo nivel y muéstrame la prueba (el fragmento, la línea y la entrada que provoca el fallo).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-revisao-cruzada (el README, resultados/RESUMO.md y la skill en .claude/skills/revisao-cruzada). Revisa en cuáles de estas herramientas tengo una sesión iniciada con mi suscripción: Claude Code (claude), Codex (codex) y Antigravity (agy). No instales nada ni uses una clave de API. Revisa mi proyecto y dime, en lenguaje sencillo, cuál de los 4 niveles de revisión cruzada (preguntar "perguntar", ida y vuelta "ida e volta", delegar "repassar", bucle "laço") sirve para el trabajo que acabo de hacer, quién asumiría cada rol y cuánto debería tardar. Si solo tengo un modelo, muéstrame cómo hacerlo con sesiones nuevas de ese modelo. No cambies, instales ni ejecutes nada antes de que te dé el sí. Cuando te dé el sí, ejecuta un solo nivel y muéstrame la prueba (el fragmento, la línea y la entrada que provoca el fallo).
 ```
 
 ## Los 4 niveles
@@ -79,7 +79,7 @@ En promedio, cada llamada tardó 11 s con Claude, 15 s con una sesión nueva de 
 
 ### Ejecución
 ```bash
-git clone https://github.com/inematds/revisao-cruzada && cd revisao-cruzada
+git clone https://github.com/linnoff88-dev/arckhe-revisao-cruzada && cd revisao-cruzada
 python3 rc.py modelos                     # qué CLI tienen sesión iniciada
 python3 rc.py perguntar "¿Esta función cumple la regla del docstring?" --arquivo exemplo/dividir_conta.py
 python3 rc.py medir                       # ronda 1 (~8 min); --rodada 2 para la difícil
@@ -104,7 +104,7 @@ La medición sigue estos pasos. ⚙️ `python3 rc.py medir` → 🤖 primera re
 | archivo | qué es |
 |---|---|
 | `rc.py` | los 4 niveles, `medir` y `modelos` |
-| `.claude/skills/revisao-cruzada/SKILL.md` | la skill para Claude Code (frases de activación en portugués) |
+| `.claude/skills/arckhe-revisao-cruzada/SKILL.md` | la skill para Claude Code (frases de activación en portugués) |
 | `AGENTS.md`, `GEMINI.md` | las mismas instrucciones breves para Codex y Antigravity |
 | `bancada/casos/`, `bancada/casos2/` | los cambios con errores introducidos (`gabarito.json` contiene la línea, la descripción y los pasos para reproducir cada error) |
 | `bancada/medir.py`, `bancada/avaliar.py`, `bancada/resumo.py` | ejecución de la ronda, evaluación y puntuación, y resumen |
@@ -115,8 +115,8 @@ La medición sigue estos pasos. ⚙️ `python3 rc.py medir` → 🤖 primera re
 | `FALHAS.md` | qué falló y la corrección mínima |
 
 ## Hermanos
-- **Claude y Gemini juntos** — 8 formas de hacer que trabajen juntos, 4 de ellas probadas. https://inematds.github.io/claude-gemini/guia/
-- **claudex** — Claude escribe el plan y Codex lo critica en rondas hasta que se resuelven todas las observaciones. https://github.com/inematds/claudex
+- **Claude y Gemini juntos** — 8 formas de hacer que trabajen juntos, 4 de ellas probadas. https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/
+- **claudex** — Claude escribe el plan y Codex lo critica en rondas hasta que se resuelven todas las observaciones. https://github.com/linnoff88-dev/claudex
 
 ## Límites
 - Aunque dos modelos estén de acuerdo, revisa el fragmento, la línea y la entrada que provoca el fallo para comprobar el hallazgo.

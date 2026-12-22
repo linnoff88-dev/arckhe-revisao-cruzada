@@ -1,12 +1,12 @@
 # Cross review
 
-[![Cross review](guia/assets/banner-en.jpg)](https://inematds.github.io/revisao-cruzada/guia/en/)
+[![Cross review](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 User guide
 
-Full guide (landing page and walkthrough) at **https://inematds.github.io/revisao-cruzada/guia/en/** · Build from scratch with [`PLAYBOOK.md`](PLAYBOOK.md) (in Portuguese)
+Full guide (landing page and walkthrough) at **https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/en/** · Build from scratch with [`PLAYBOOK.md`](PLAYBOOK.md) (in Portuguese)
 
 ## What it is
 
@@ -17,7 +17,7 @@ You spend hours working on a project with AI. It says, “Done, all the tests pa
 Open Claude Code, Codex, or Antigravity in your project and paste the following:
 
 ```text
-Read the repository at https://github.com/inematds/revisao-cruzada (README.en.md, resultados/RESUMO.md, and the skill in .claude/skills/revisao-cruzada). Check which of these tools I'm signed in to through my subscription: Claude Code (claude), Codex (codex), and Antigravity (agy). Don't install anything or use an API key. Look at my project and tell me in plain language which of the 4 levels of cross review (ask "perguntar", back and forth "ida e volta", hand off "repassar", loop "laço") fits the work I just finished, who would take each role, and how long it should take. If I only have one model, show me how to use fresh sessions of that model. Don't change, install, or run anything until I say yes. Once I say yes, run just one level and show me the evidence: the snippet, the line, and the input that breaks it.
+Read the repository at https://github.com/linnoff88-dev/arckhe-revisao-cruzada (README.en.md, resultados/RESUMO.md, and the skill in .claude/skills/revisao-cruzada). Check which of these tools I'm signed in to through my subscription: Claude Code (claude), Codex (codex), and Antigravity (agy). Don't install anything or use an API key. Look at my project and tell me in plain language which of the 4 levels of cross review (ask "perguntar", back and forth "ida e volta", hand off "repassar", loop "laço") fits the work I just finished, who would take each role, and how long it should take. If I only have one model, show me how to use fresh sessions of that model. Don't change, install, or run anything until I say yes. Once I say yes, run just one level and show me the evidence: the snippet, the line, and the input that breaks it.
 ```
 
 ## The 4 levels
@@ -83,7 +83,7 @@ Average time per call was 11 s for Claude, 15 s for the fresh Claude session, 8 
 ### Run
 
 ```bash
-git clone https://github.com/inematds/revisao-cruzada && cd revisao-cruzada
+git clone https://github.com/linnoff88-dev/arckhe-revisao-cruzada && cd revisao-cruzada
 python3 rc.py modelos                     # which CLIs are signed in
 python3 rc.py perguntar "Does this function follow the docstring rule?" --arquivo exemplo/dividir_conta.py
 python3 rc.py medir                       # round 1 (~8 min); --rodada 2 for the hard round
@@ -111,7 +111,7 @@ To run the benchmark, follow this sequence. ⚙️ `python3 rc.py medir` → �
 | file | what it is |
 |---|---|
 | `rc.py` | The 4 levels, `medir`, and `modelos` |
-| `.claude/skills/revisao-cruzada/SKILL.md` | The Claude Code skill, with triggers in Portuguese |
+| `.claude/skills/arckhe-revisao-cruzada/SKILL.md` | The Claude Code skill, with triggers in Portuguese |
 | `AGENTS.md`, `GEMINI.md` | The same brief instructions for Codex and Antigravity |
 | `bancada/casos/`, `bancada/casos2/` | The changes with seeded bugs (`gabarito.json` has the line, description, and steps to reproduce each bug) |
 | `bancada/medir.py`, `bancada/avaliar.py`, `bancada/resumo.py` | Benchmark runner, judge and scoring, and summary generator |
@@ -123,8 +123,8 @@ To run the benchmark, follow this sequence. ⚙️ `python3 rc.py medir` → �
 
 ## Siblings
 
-- **Claude and Gemini together** — 8 ways to get the two working together, 4 of them tested. https://inematds.github.io/claude-gemini/guia/
-- **claudex** — Claude writes the plan and Codex critiques it in rounds until there’s nothing left to fix. https://github.com/inematds/claudex
+- **Claude and Gemini together** — 8 ways to get the two working together, 4 of them tested. https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/
+- **claudex** — Claude writes the plan and Codex critiques it in rounds until there’s nothing left to fix. https://github.com/linnoff88-dev/claudex
 
 ## Limits
 

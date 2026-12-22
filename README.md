@@ -1,12 +1,12 @@
 # Revisão cruzada
 
-[![Revisão cruzada](guia/assets/banner.jpg)](https://inematds.github.io/revisao-cruzada/guia/)
+[![Revisão cruzada](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo): **https://inematds.github.io/revisao-cruzada/guia/** · Construir do zero: [`PLAYBOOK.md`](PLAYBOOK.md)
+Guia completo (landing + passo a passo): **https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/** · Construir do zero: [`PLAYBOOK.md`](PLAYBOOK.md)
 
 ## O que é
 
@@ -17,7 +17,7 @@ Você passa horas com a IA num projeto, ela diz "pronto, todos os testes passara
 Abra o Claude Code, o Codex ou o Antigravity no seu projeto e cole:
 
 ```text
-Leia o repositório https://github.com/inematds/revisao-cruzada (o README, o resultados/RESUMO.md e a skill em .claude/skills/revisao-cruzada). Veja quais destas ferramentas eu tenho logadas pela assinatura: Claude Code (claude), Codex (codex) e Antigravity (agy). Não instale nada e não use chave de API. Olhe o meu projeto e me diga, em linguagem simples, qual dos 4 níveis de revisão cruzada (perguntar, ida e volta, repassar, laço) serve para o trabalho que acabei de fazer, quem faria cada papel e quanto tempo deve levar. Se eu só tiver um modelo, mostre como fazer com sessões novas dele. Não mude, instale nem rode nada antes do meu sim. Com o meu sim, rode um nível só e me mostre a prova (o trecho, a linha, a entrada que quebra).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-revisao-cruzada (o README, o resultados/RESUMO.md e a skill em .claude/skills/revisao-cruzada). Veja quais destas ferramentas eu tenho logadas pela assinatura: Claude Code (claude), Codex (codex) e Antigravity (agy). Não instale nada e não use chave de API. Olhe o meu projeto e me diga, em linguagem simples, qual dos 4 níveis de revisão cruzada (perguntar, ida e volta, repassar, laço) serve para o trabalho que acabei de fazer, quem faria cada papel e quanto tempo deve levar. Se eu só tiver um modelo, mostre como fazer com sessões novas dele. Não mude, instale nem rode nada antes do meu sim. Com o meu sim, rode um nível só e me mostre a prova (o trecho, a linha, a entrada que quebra).
 ```
 
 ## Os 4 níveis
@@ -79,7 +79,7 @@ Tempo médio por chamada: Claude 11 s, sessão nova do Claude 15 s, Codex 8 s, G
 
 ### Rodar
 ```bash
-git clone https://github.com/inematds/revisao-cruzada && cd revisao-cruzada
+git clone https://github.com/linnoff88-dev/arckhe-revisao-cruzada && cd revisao-cruzada
 python3 rc.py modelos                     # quem está logado
 python3 rc.py perguntar "Esta função cumpre a regra da docstring?" --arquivo exemplo/dividir_conta.py
 python3 rc.py medir                       # rodada 1 (~8 min); --rodada 2 para a difícil
@@ -104,7 +104,7 @@ Para medir: ⚙️ `python3 rc.py medir` → 🤖 1ª passada do Claude, depois 
 | arquivo | o que é |
 |---|---|
 | `rc.py` | os 4 níveis, `medir` e `modelos` |
-| `.claude/skills/revisao-cruzada/SKILL.md` | a skill para o Claude Code (gatilhos em português) |
+| `.claude/skills/arckhe-revisao-cruzada/SKILL.md` | a skill para o Claude Code (gatilhos em português) |
 | `AGENTS.md`, `GEMINI.md` | as mesmas instruções, curtas, para o Codex e o Antigravity |
 | `bancada/casos/`, `bancada/casos2/` | as mudanças com erros plantados (`gabarito.json` tem linha, descrição e reprodução de cada erro) |
 | `bancada/medir.py`, `bancada/avaliar.py`, `bancada/resumo.py` | rodada, juiz e placar, resumo |
@@ -115,8 +115,8 @@ Para medir: ⚙️ `python3 rc.py medir` → 🤖 1ª passada do Claude, depois 
 | `FALHAS.md` | o que quebrou e a menor correção |
 
 ## Irmãos
-- **Claude e Gemini juntos** — 8 jeitos de pôr os dois para trabalhar juntos, 4 testados: https://inematds.github.io/claude-gemini/guia/
-- **claudex** — o Claude escreve o plano e o Codex critica, em rodadas, até não sobrar o que corrigir: https://github.com/inematds/claudex
+- **Claude e Gemini juntos** — 8 jeitos de pôr os dois para trabalhar juntos, 4 testados: https://linnoff88-dev.github.io/arckhe-revisao-cruzada/guia/
+- **claudex** — o Claude escreve o plano e o Codex critica, em rodadas, até não sobrar o que corrigir: https://github.com/linnoff88-dev/arckhe-claudex
 
 ## Limites
 - Concordância não é prova: quando dois modelos concordam, ainda vale olhar o trecho, a linha e a entrada que quebra.

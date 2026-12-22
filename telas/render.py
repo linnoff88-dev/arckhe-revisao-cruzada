@@ -63,7 +63,7 @@ padding:6px 14px;border-radius:999px;border:1px solid var(--line)}
 def pagina(nome, chip, titulo, corpo, fonte):
     doc = (f"<!doctype html><html lang=pt-BR><meta charset=utf-8><style>{CSS}</style><body>"
            f"<div class=chip>{chip}</div><h1>{titulo}</h1>{corpo}"
-           f"<div class=rod><span><b>INEMA.CLUB</b> · revisão cruzada</span><span>{e(fonte)}</span></div></body></html>")
+           f"<div class=rod><span><b>ARCKHÉ AI</b> · revisão cruzada</span><span>{e(fonte)}</span></div></body></html>")
     (HTML / f"{nome}.html").write_text(doc)
 
 

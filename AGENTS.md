@@ -1,6 +1,6 @@
 # revisao-cruzada — instruções para o Codex
 
-Este repo põe um segundo modelo (ou uma sessão nova) para conferir trabalho pronto. O método completo está em `.claude/skills/revisao-cruzada/SKILL.md`; leia antes de agir.
+Este repo põe um segundo modelo (ou uma sessão nova) para conferir trabalho pronto. O método completo está em `.claude/skills/arckhe-revisao-cruzada/SKILL.md`; leia antes de agir.
 
 - Quatro níveis, todos pelo `rc.py`: `perguntar` (segunda opinião às cegas), `idaevolta` (debate com teto, padrão 3), `repassar` (faz uma parte e devolve), `laco` (plano × crítica, execução, auditor de contexto limpo).
 - `python3 rc.py modelos` mostra quais CLIs estão logadas. Só assinatura: `claude -p`, `codex exec`, `agy -p`. Nada de API, chave, OpenRouter ou modelo local.

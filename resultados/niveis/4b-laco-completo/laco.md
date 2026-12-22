@@ -80,7 +80,7 @@ VEREDITO: DIVERGE
    - as partes nunca diferem em mais de 1 centavo e vêm em ordem decrescente;
    - o tipo de retorno é o mesmo da versão original.
 
-9. **Verificar.** Rodo `pytest -q` e só dou como pronto com a suíte toda verde. Relato a saída real e entrego os dois arquivos com commit (autor `inematds`).
+9. **Verificar.** Rodo `pytest -q` e só dou como pronto com a suíte toda verde. Relato a saída real e entrego os dois arquivos com commit (autor `linnoff88-dev`).
 
 Não preciso de nenhuma confirmação sua: sigo daqui direto para o passo 1.
 
